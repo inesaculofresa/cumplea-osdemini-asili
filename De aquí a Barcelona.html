@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>De aquí a Barcelona</title>
+  <style>
+    @font-face {
+      font-family: "Entropic Brush";
+      src: url("EntropicBrush.otf") format("opentype");
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Sigher";
+      src: url("Sigher.ttf") format("truetype");
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Berkshire Swash";
+      src: url("fonts/BerkshireSwash-Regular.ttf") format("truetype");
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Gochi Hand";
+      src: url("fonts/GochiHand-Regular.ttf") format("truetype");
+      font-display: swap;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #f3c9e0;
+    }
+
+    body {
+      min-height: 100dvh;
+      padding: 2.5rem 1.25rem 3rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .pagina {
+      width: min(100%, 560px);
+    }
+
+    h1 {
+      margin: 0 0 1.75rem;
+      text-align: center;
+      color: #fff;
+      font-family: "Entropic Brush", "Berkshire Swash", cursive;
+      font-size: clamp(2.4rem, 11vw, 3.6rem);
+      font-weight: 400;
+      line-height: 0.95;
+      text-shadow:
+        0 0.03em 0 #111,
+        0.03em 0.05em 0 #111,
+        -0.02em 0.03em 0 #111,
+        0 0.08em 0.12em rgba(0, 0, 0, 0.25);
+    }
+
+    .texto {
+      margin: 0;
+      color: #fff;
+      font-family: "Sigher", "Gochi Hand", cursive;
+      font-size: clamp(1.2rem, 4.6vw, 1.55rem);
+      font-weight: 400;
+      line-height: 1.45;
+      text-align: center;
+      -webkit-text-stroke: 0.032em #111;
+      paint-order: stroke fill;
+    }
+
+    .cierre {
+      margin: 1.75rem 0 0;
+      color: #fff;
+      font-family: "Sigher", "Gochi Hand", cursive;
+      font-size: clamp(1.3rem, 5vw, 1.7rem);
+      font-weight: 400;
+      line-height: 1.35;
+      text-align: center;
+      -webkit-text-stroke: 0.032em #111;
+      paint-order: stroke fill;
+    }
+
+    .volver {
+      display: inline-block;
+      margin-top: 2.25rem;
+      color: #fff;
+      font-family: "Sigher", "Gochi Hand", cursive;
+      font-size: 1.6rem;
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
+      -webkit-text-stroke: 0.035em #111;
+      paint-order: stroke fill;
+    }
+
+    .volver:hover {
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <main class="pagina">
+    <h1>De aquí a<br>Barcelona</h1>
+
+    <p class="texto">
+      Desde hace ya tiempo, sabemos muy bien que
+      la distancia nunca ha sido un impedimento en
+      nuestra relación. Es más, es un reto que hace
+      que nuestra amistad sea más bonita: años sin
+      vernos, y aún así, tenemos claro lo mucho que
+      nos queremos. Mucha gente no entiende este
+      tipo de amistades, y seguramente sea porque
+      ni se han esforzado en valorar realmente a la
+      persona que, aunque esté a kilómetros de ti, la
+      conexión entre vosotras hace que se sienta
+      más cercana. Vernos crecer ha sido el mejor
+      regalo de esta vida y espero fielmente que
+      sigamos haciéndolo hasta poder vernos al fin.
+    </p>
+
+    <p class="cierre">Te quiero muchísimo mi sirenita.</p>
+
+    <a class="volver" href="index.html">volver</a>
+  </main>
+</body>
+</html>

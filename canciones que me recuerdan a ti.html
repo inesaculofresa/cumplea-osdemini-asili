@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canciones que me recuerdan a ti</title>
+  <style>
+    @font-face {
+      font-family: "Entropic Brush";
+      src: url("EntropicBrush.otf") format("opentype");
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Sigher";
+      src: url("Sigher.ttf") format("truetype");
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Berkshire Swash";
+      src: url("fonts/BerkshireSwash-Regular.ttf") format("truetype");
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Gochi Hand";
+      src: url("fonts/GochiHand-Regular.ttf") format("truetype");
+      font-display: swap;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #f3c9e0;
+    }
+
+    body {
+      min-height: 100dvh;
+      padding: 2.5rem 1.25rem 3rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .pagina {
+      width: min(100%, 520px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      margin: 0 0 1.75rem;
+      text-align: center;
+      color: #fff;
+      font-family: "Entropic Brush", "Berkshire Swash", cursive;
+      font-size: clamp(2rem, 9.5vw, 3.2rem);
+      font-weight: 400;
+      line-height: 0.95;
+      text-shadow:
+        0 0.03em 0 #111,
+        0.03em 0.05em 0 #111,
+        -0.02em 0.03em 0 #111,
+        0 0.08em 0.12em rgba(0, 0, 0, 0.25);
+    }
+
+    .qr {
+      width: min(100%, 360px);
+      height: auto;
+      display: block;
+      background: #fff;
+    }
+
+    .volver {
+      display: inline-block;
+      margin-top: 2.25rem;
+      color: #fff;
+      font-family: "Sigher", "Gochi Hand", cursive;
+      font-size: 1.6rem;
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
+      -webkit-text-stroke: 0.035em #111;
+      paint-order: stroke fill;
+    }
+
+    .volver:hover {
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <main class="pagina">
+    <h1>Canciones que<br>me recuerdan a ti</h1>
+
+    <img class="qr" src="código.jpg" alt="Código QR de la playlist">
+
+    <a class="volver" href="index.html">volver</a>
+  </main>
+</body>
+</html>

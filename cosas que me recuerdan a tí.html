@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cosas que me recuerdan a ti</title>
+  <style>
+    @font-face {
+      font-family: "Entropic Brush";
+      src: url("EntropicBrush.otf") format("opentype");
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Sigher";
+      src: url("Sigher.ttf") format("truetype");
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Berkshire Swash";
+      src: url("fonts/BerkshireSwash-Regular.ttf") format("truetype");
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Gochi Hand";
+      src: url("fonts/GochiHand-Regular.ttf") format("truetype");
+      font-display: swap;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #f3c9e0;
+    }
+
+    body {
+      min-height: 100dvh;
+      padding: 2.5rem 1.25rem 3rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .pagina {
+      width: min(100%, 520px);
+    }
+
+    h1 {
+      margin: 0 0 1.75rem;
+      text-align: center;
+      color: #fff;
+      font-family: "Entropic Brush", "Berkshire Swash", cursive;
+      font-size: clamp(2.4rem, 11vw, 3.6rem);
+      font-weight: 400;
+      line-height: 0.95;
+      text-shadow:
+        0 0.03em 0 #111,
+        0.03em 0.05em 0 #111,
+        -0.02em 0.03em 0 #111,
+        0 0.08em 0.12em rgba(0, 0, 0, 0.25);
+    }
+
+    ul {
+      margin: 0;
+      padding: 0 0 0 0.35rem;
+      list-style: none;
+    }
+
+    li {
+      position: relative;
+      margin: 0 0 0.35em;
+      padding-left: 1.15em;
+      color: #fff;
+      font-family: "Sigher", "Gochi Hand", cursive;
+      font-size: clamp(1.35rem, 5.2vw, 1.75rem);
+      font-weight: 400;
+      line-height: 1.2;
+      -webkit-text-stroke: 0.035em #111;
+      paint-order: stroke fill;
+    }
+
+    li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #fff;
+      -webkit-text-stroke: 0.035em #111;
+      paint-order: stroke fill;
+    }
+
+    .volver {
+      display: inline-block;
+      margin-top: 2.25rem;
+      color: #fff;
+      font-family: "Sigher", "Gochi Hand", cursive;
+      font-size: 1.6rem;
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
+      -webkit-text-stroke: 0.035em #111;
+      paint-order: stroke fill;
+    }
+
+    .volver:hover {
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <main class="pagina">
+    <h1>Cosas que me<br>recuerdan a ti</h1>
+
+    <ul>
+      <li>Los gatos</li>
+      <li>Trueno</li>
+      <li>Theodore Nott</li>
+      <li>El trap argentino</li>
+      <li>Rickyedit</li>
+      <li>Kidd Keo</li>
+      <li>Discord</li>
+      <li>El color azul</li>
+      <li>las Crumbl cookies</li>
+      <li>Mason Thames</li>
+      <li>Los juegos del hambre</li>
+      <li>Five nights at Freddy's</li>
+      <li>El olor a bacon</li>
+      <li>The black phone</li>
+      <li>El olor a bacon</li>
+      <li>Cuba</li>
+      <li>Las patatas fritas de palo</li>
+      <li>el catalán</li>
+      <li>El teatro Lope de Vega</li>
+      <li>Bershka</li>
+      <li>Los pósters</li>
+      <li>El anime</li>
+    </ul>
+
+    <a class="volver" href="index.html">volver</a>
+  </main>
+</body>
+</html>

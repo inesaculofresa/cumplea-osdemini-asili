@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Razones por las que te quiero</title>
+  <style>
+    @font-face {
+      font-family: "Entropic Brush";
+      src: url("EntropicBrush.otf") format("opentype");
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Sigher";
+      src: url("Sigher.ttf") format("truetype");
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Berkshire Swash";
+      src: url("fonts/BerkshireSwash-Regular.ttf") format("truetype");
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Gochi Hand";
+      src: url("fonts/GochiHand-Regular.ttf") format("truetype");
+      font-display: swap;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #f3c9e0;
+    }
+
+    body {
+      min-height: 100dvh;
+      padding: 2.5rem 1.25rem 3rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .pagina {
+      width: min(100%, 560px);
+    }
+
+    h1 {
+      margin: 0 0 1.75rem;
+      text-align: center;
+      color: #fff;
+      font-family: "Entropic Brush", "Berkshire Swash", cursive;
+      font-size: clamp(2.2rem, 10vw, 3.4rem);
+      font-weight: 400;
+      line-height: 0.95;
+      text-shadow:
+        0 0.03em 0 #111,
+        0.03em 0.05em 0 #111,
+        -0.02em 0.03em 0 #111,
+        0 0.08em 0.12em rgba(0, 0, 0, 0.25);
+    }
+
+    ul {
+      margin: 0;
+      padding: 0 0 0 0.35rem;
+      list-style: none;
+    }
+
+    li {
+      position: relative;
+      margin: 0 0 0.45em;
+      padding-left: 1.15em;
+      color: #fff;
+      font-family: "Sigher", "Gochi Hand", cursive;
+      font-size: clamp(1.25rem, 4.8vw, 1.65rem);
+      font-weight: 400;
+      line-height: 1.25;
+      -webkit-text-stroke: 0.035em #111;
+      paint-order: stroke fill;
+    }
+
+    li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #fff;
+      -webkit-text-stroke: 0.035em #111;
+      paint-order: stroke fill;
+    }
+
+    .volver {
+      display: inline-block;
+      margin-top: 2.25rem;
+      color: #fff;
+      font-family: "Sigher", "Gochi Hand", cursive;
+      font-size: 1.6rem;
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
+      -webkit-text-stroke: 0.035em #111;
+      paint-order: stroke fill;
+    }
+
+    .volver:hover {
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <main class="pagina">
+    <h1>Razones por las<br>que te quiero</h1>
+
+    <ul>
+      <li>Tus audios al salir de clase</li>
+      <li>Tu risa alocada</li>
+      <li>Tus ojos grandes</li>
+      <li>Como te queda el pintalabios</li>
+      <li>La cantidad de cosas que te gustan</li>
+      <li>Las fotos de tus gatos</li>
+      <li>Tu pasión por los artistas que te gustan</li>
+      <li>Las películas y series que ves</li>
+      <li>Tu valentía</li>
+      <li>Tu sonrisa cuando disfrutas</li>
+      <li>Cuando dices "te quiero" sin motivo</li>
+      <li>Cuando odias a las mismas personas que yo sin si quiera conocerlas</li>
+      <li>Cuando te envío una foto mía y me llamas guapa.</li>
+      <li>Tus historias en el espejo</li>
+      <li>Tus compartidos de tiktok</li>
+      <li>Cómo me haces sentir acompañada en los peores momentos</li>
+      <li>Cuando compartes un nuevo gusto tuyo conmigo.</li>
+    </ul>
+
+    <a class="volver" href="index.html">volver</a>
+  </main>
+</body>
+</html>
